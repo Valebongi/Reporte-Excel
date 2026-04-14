@@ -1,0 +1,8 @@
+pyodbc
+SQLAlchemy
+pandas
+python-dotenv
+apscheduler>=3.10
+gspread>=6.0
+google-auth>=2.0
+psycopg2-binary
